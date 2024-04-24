@@ -5,6 +5,7 @@ Submission criteria:
 1. MUST contain the FULL system seed.
 2. Must include any modifications done to the mod. This includes changing settings from default.
 3. A screenshot of the place.
+
 Optional:
 1. A description of the place.
 
